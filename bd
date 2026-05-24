@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday My Love ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(135deg,#ff5f8f,#ff9fb2,#ffd6de);
+    position:relative;
+}
+
+/* Animated Background Glow */
+body::before{
+    content:"";
+    position:absolute;
+    width:700px;
+    height:700px;
+    background:radial-gradient(circle,rgba(255,255,255,0.35),transparent 70%);
+    animation:pulse 5s infinite;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+
+/* Floating Hearts */
+.heart{
+    position:absolute;
+    color:white;
+    font-size:25px;
+    animation:float 7s linear infinite;
+    opacity:0.7;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh) scale(0.5);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh) scale(1.5);
+        opacity:0;
+    }
+}
+
+/* Sparkles */
+.sparkle{
+    position:absolute;
+    width:5px;
+    height:5px;
+    background:white;
+    border-radius:50%;
+    animation:sparkleAnim 3s linear infinite;
+}
+
+@keyframes sparkleAnim{
+    0%{
+        transform:translateY(0) scale(0);
+        opacity:0;
+    }
+    50%{
+        opacity:1;
+        transform:translateY(-50px) scale(1.5);
+    }
+    100%{
+        transform:translateY(-100px) scale(0);
+        opacity:0;
+    }
+}
+
+/* Main Card */
+.card{
+    width:430px;
+    padding:30px;
+    border-radius:30px;
+    text-align:center;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.3);
+    box-shadow:0 10px 40px rgba(0,0,0,0.2);
+    position:relative;
+    z-index:10;
+}
+
+/* Photo */
+.photo{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    box-shadow:0 0 25px rgba(255,255,255,0.7);
+    margin-bottom:15px;
+    animation:photoGlow 3s infinite;
+}
+
+@keyframes photoGlow{
+    0%{box-shadow:0 0 20px rgba(255,255,255,0.5);}
+    50%{box-shadow:0 0 40px rgba(255,255,255,1);}
+    100%{box-shadow:0 0 20px rgba(255,255,255,0.5);}
+}
+
+/* Text */
+h1{
+    color:white;
+    font-size:38px;
+    margin-bottom:10px;
+    text-shadow:0 0 15px rgba(255,255,255,0.7);
+}
+
+p{
+    color:white;
+    font-size:17px;
+    line-height:1.6;
+    margin-bottom:35px;
+}
+
+/* Cake */
+.cake{
+    position:relative;
+    width:260px;
+    height:220px;
+    margin:auto;
+}
+
+/* Base */
+.base{
+    position:absolute;
+    bottom:0;
+    width:260px;
+    height:90px;
+    background:linear-gradient(to bottom,#ff5e8a,#ff2f6d);
+    border-radius:0 0 25px 25px;
+    box-shadow:
+        inset 0 -10px rgba(0,0,0,0.15),
+        0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Middle */
+.middle{
+    position:absolute;
+    bottom:75px;
+    left:25px;
+    width:210px;
+    height:70px;
+    background:linear-gradient(to bottom,#ff8fb1,#ff5f8f);
+    border-radius:20px;
+}
+
+/* Top */
+.top{
+    position:absolute;
+    bottom:135px;
+    left:60px;
+    width:140px;
+    height:55px;
+    background:linear-gradient(to bottom,#ffd1dc,#ff9fb2);
+    border-radius:18px;
+}
+
+/* Cream */
+.base::before,
+.middle::before,
+.top::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:14px;
+    background:white;
+    border-radius:20px;
+}
+
+/* Drips */
+.drip{
+    position:absolute;
+    background:#fff;
+    border-radius:0 0 10px 10px;
+}
+
+.drip1{
+    width:18px;
+    height:25px;
+    left:30px;
+    top:10px;
+}
+
+.drip2{
+    width:14px;
+    height:18px;
+    left:80px;
+    top:10px;
+}
+
+.drip3{
+    width:20px;
+    height:28px;
+    right:40px;
+    top:10px;
+}
+
+/* Candle */
+.candle{
+    position:absolute;
+    width:18px;
+    height:70px;
+    background:linear-gradient(to bottom,#fff,#ddd);
+    left:50%;
+    top:15px;
+    transform:translateX(-50%);
+    border-radius:10px;
+}
+
+/* Flame */
+.flame{
+    position:absolute;
+    width:28px;
+    height:28px;
+    background:radial-gradient(circle,yellow 20%,orange 70%);
+    top:-25px;
+    left:50%;
+    transform:translateX(-50%);
+    border-radius:50%;
+    box-shadow:
+        0 0 20px orange,
+        0 0 40px yellow,
+        0 0 60px orange;
+    animation:flicker 0.15s infinite alternate;
+}
+
+@keyframes flicker{
+    from{
+        transform:translateX(-50%) scale(1) rotate(-2deg);
+    }
+    to{
+        transform:translateX(-50%) scale(1.15) rotate(2deg);
+    }
+}
+
+/* Smoke */
+.smoke{
+    position:absolute;
+    width:20px;
+    height:20px;
+    background:rgba(200,200,200,0.5);
+    border-radius:50%;
+    top:-20px;
+    left:50%;
+    transform:translateX(-50%);
+    opacity:0;
+}
+
+@keyframes smokeAnim{
+    0%{
+        transform:translateX(-50%) translateY(0) scale(0.5);
+        opacity:0.8;
+    }
+    100%{
+        transform:translateX(-50%) translateY(-80px) scale(2);
+        opacity:0;
+    }
+}
+
+/* Button */
+.btn{
+    margin-top:35px;
+    padding:14px 30px;
+    border:none;
+    border-radius:40px;
+    background:white;
+    color:#ff4081;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.btn:hover{
+    transform:scale(1.08);
+}
+
+/* Music Button */
+.music-btn{
+    position:absolute;
+    top:20px;
+    right:20px;
+    background:white;
+    border:none;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    font-size:22px;
+    cursor:pointer;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    z-index:100;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+    <!-- Replace this mp3 -->
+    <source src="birthday-song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Music Button -->
+<button class="music-btn" onclick="toggleMusic()">
+    🎵
+</button>
+
+<!-- Hearts -->
+<div class="heart" style="left:10%;animation-duration:6s;">❤️</div>
+<div class="heart" style="left:25%;animation-duration:9s;">❤️</div>
+<div class="heart" style="left:45%;animation-duration:7s;">❤️</div>
+<div class="heart" style="left:65%;animation-duration:10s;">❤️</div>
+<div class="heart" style="left:85%;animation-duration:6s;">❤️</div>
+
+<!-- Sparkles -->
+<div class="sparkle" style="left:20%;top:80%;"></div>
+<div class="sparkle" style="left:50%;top:90%;animation-delay:1s;"></div>
+<div class="sparkle" style="left:75%;top:85%;animation-delay:2s;"></div>
+
+<div class="card">
+
+    <!-- Replace with your image -->
+    <img src="girlfriend.jpg" class="photo" alt="My Love">
+
+    <h1>Happy Birthday ❤️</h1>
+
+    <p>
+        You are the sweetest part of my life 💕<br>
+        I love you forever ✨
+    </p>
+
+    <div class="cake">
+
+        <div class="candle">
+            <div class="flame" id="flame"></div>
+            <div class="smoke" id="smoke"></div>
+        </div>
+
+        <div class="top">
+            <div class="drip drip1"></div>
+            <div class="drip drip2"></div>
+            <div class="drip drip3"></div>
+        </div>
+
+        <div class="middle"></div>
+
+        <div class="base"></div>
+
+    </div>
+
+    <button class="btn" onclick="blowCandle()">
+        Blow Candle 🎂
+    </button>
+
+</div>
+
+<script>
+
+let candleOn = true;
+
+function blowCandle(){
+
+    const flame = document.getElementById("flame");
+    const smoke = document.getElementById("smoke");
+
+    if(candleOn){
+
+        flame.style.display = "none";
+
+        smoke.style.opacity = "1";
+        smoke.style.animation = "smokeAnim 2s forwards";
+
+        createConfetti();
+
+        setTimeout(()=>{
+            smoke.style.opacity = "0";
+            smoke.style.animation = "";
+        },2000);
+
+        alert("🎉 Happy Birthday My Love ❤️");
+
+    }else{
+
+        flame.style.display = "block";
+    }
+
+    candleOn = !candleOn;
+}
+
+/* Background Music */
+const music = document.getElementById("bgMusic");
+
+function toggleMusic(){
+
+    if(music.paused){
+        music.play();
+    }else{
+        music.pause();
+    }
+}
+
+/* Confetti Effect */
+function createConfetti(){
+
+    for(let i=0;i<100;i++){
+
+        let confetti = document.createElement("div");
+
+        confetti.style.position = "absolute";
+        confetti.style.width = "10px";
+        confetti.style.height = "10px";
+        confetti.style.background = 
+            `hsl(${Math.random()*360},100%,50%)`;
+
+        confetti.style.left = Math.random()*100 + "vw";
+        confetti.style.top = "-10px";
+
+        confetti.style.borderRadius = "50%";
+        confetti.style.zIndex = "999";
+
+        document.body.appendChild(confetti);
+
+        let animation = confetti.animate([
+            {
+                transform:`translateY(0) rotate(0deg)`
+            },
+            {
+                transform:`translateY(100vh) rotate(720deg)`
+            }
+        ],{
+            duration:3000 + Math.random()*2000
+        });
+
+        animation.onfinish = ()=>{
+            confetti.remove();
+        }
+    }
+}
+
+</script>
+
+</body>
+</html>
